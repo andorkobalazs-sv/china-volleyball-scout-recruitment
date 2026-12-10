@@ -1,0 +1,676 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Volleyball Data Scout Recruitment | China</title>
+
+    <meta name="description" content="Become a freelance Volleyball Data Scout in China. Flexible work, full training and €24 per successfully completed match.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b0d10;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(5,7,10,0.82), rgba(5,7,10,0.92)),
+                radial-gradient(circle at top right, #26364b, #0b0d10 55%);
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 14px;
+            border: 1px solid #566170;
+            border-radius: 30px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            color: #d7dde5;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            max-width: 700px;
+            color: #c8cdd4;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease;
+        }
+
+        .btn-primary {
+            background: #ffffff;
+            color: #0b0d10;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            border: 1px solid #59616d;
+            color: #ffffff;
+        }
+
+        .btn-secondary:hover {
+            background: #161a20;
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-dark {
+            background: #0f1217;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .section-intro {
+            color: #aeb5bf;
+            max-width: 700px;
+            margin-bottom: 50px;
+            font-size: 18px;
+        }
+
+        /* GRID */
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #15191f;
+            border: 1px solid #252b33;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .card-number {
+            font-size: 14px;
+            color: #8e98a5;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #adb4be;
+        }
+
+        /* REQUIREMENTS */
+
+        .requirements {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .requirement {
+            padding: 25px;
+            border-bottom: 1px solid #282e36;
+        }
+
+        .requirement strong {
+            display: block;
+            font-size: 19px;
+            margin-bottom: 5px;
+        }
+
+        .requirement span {
+            color: #aeb5bf;
+        }
+
+        /* PAYMENT */
+
+        .payment-box {
+            background: #15191f;
+            border: 1px solid #2b323c;
+            border-radius: 15px;
+            padding: 45px;
+            max-width: 750px;
+        }
+
+        .payment-number {
+            font-size: 50px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .payment-box p {
+            color: #b5bbc4;
+            font-size: 18px;
+        }
+
+        /* FAQ */
+
+        .faq {
+            max-width: 800px;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #2a3038;
+            padding: 22px 0;
+        }
+
+        .faq-item h3 {
+            margin-bottom: 8px;
+            font-size: 19px;
+        }
+
+        .faq-item p {
+            color: #aeb5bf;
+        }
+
+        /* CTA */
+
+        .cta {
+            text-align: center;
+            background: #15191f;
+        }
+
+        .cta h2 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #aeb5bf;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 35px 0;
+            background: #080a0d;
+            color: #737c88;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .requirements {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 48px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 34px;
+            }
+
+            .payment-box {
+                padding: 30px;
+            }
+
+            .cta h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                VOLLEYBALL DATA SCOUT • CHINA
+            </div>
+
+            <h1>
+                Become a Volleyball Data Scout!
+            </h1>
+
+            <p>
+                Are you passionate about volleyball?
+                Do you know the game and understand its rules?
+                Turn your knowledge into extra income with flexible freelance work.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#apply" class="btn btn-primary">
+                    APPLY NOW
+                </a>
+
+                <a href="#how" class="btn btn-secondary">
+                    HOW DOES IT WORK?
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section id="how">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            How does it work?
+        </h2>
+
+        <p class="section-intro">
+            As a Volleyball Data Scout, you will attend live volleyball matches and record important match events in a professional online scouting system in real time.
+        </p>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <div class="card-number">
+                    01
+                </div>
+
+                <h3>
+                    Apply
+                </h3>
+
+                <p>
+                    Complete our short application form and tell us which city in China you live in, your volleyball knowledge and how many matches you could cover.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-number">
+                    02
+                </div>
+
+                <h3>
+                    Interview & Training
+                </h3>
+
+                <p>
+                    After reviewing your application, we will contact you. The next steps include a short English-language interview and the necessary training.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-number">
+                    03
+                </div>
+
+                <h3>
+                    Cover Live Matches
+                </h3>
+
+                <p>
+                    You can choose from the available matches that suit your schedule. You will attend the games and record the required events live using our online system.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHO WE ARE LOOKING FOR -->
+
+<section class="section-dark">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Who are we looking for?
+        </h2>
+
+        <p class="section-intro">
+            Previous scouting experience is not required. What matters most is your volleyball knowledge, reliability and attention to detail.
+        </p>
+
+        <div class="requirements">
+
+            <div class="requirement">
+                <strong>🏐 Good Volleyball Knowledge</strong>
+                <span>You should understand volleyball rules, scoring, match structure and the key events that happen during a game.</span>
+            </div>
+
+            <div class="requirement">
+                <strong>🇬🇧 Good English Communication Skills</strong>
+                <span>Good English is required for communication, training and working with our international team.</span>
+            </div>
+
+            <div class="requirement">
+                <strong>📱 Android Smartphone</strong>
+                <span>You must have your own reliable Android smartphone for live match coverage.</span>
+            </div>
+
+            <div class="requirement">
+                <strong>📶 Stable Mobile Internet</strong>
+                <span>A reliable mobile internet connection is necessary throughout the match.</span>
+            </div>
+
+            <div class="requirement">
+                <strong>💻 Laptop or Desktop Computer</strong>
+                <span>You will need access to a computer for system-related tasks and work communication.</span>
+            </div>
+
+            <div class="requirement">
+                <strong>🚗 Availability to Attend Matches</strong>
+                <span>You must be able to travel to volleyball venues in your city and, when possible, nearby locations.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAYMENT -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            How much can you earn?
+        </h2>
+
+        <p class="section-intro">
+            You are paid for every successfully completed match.
+        </p>
+
+        <div class="payment-box">
+
+            <div class="payment-number">
+                €24 / match
+            </div>
+
+            <p>
+                Fixed payment of €24 per successfully completed match.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FLEXIBILITY -->
+
+<section class="section-dark">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Flexible Freelance Work
+        </h2>
+
+        <p class="section-intro">
+            Volleyball scouting can be combined with your existing job, studies or other commitments.
+        </p>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>
+                    You Choose Your Availability
+                </h3>
+
+                <p>
+                    Let us know which days and times you are generally available to cover matches.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    More Matches, More Opportunities
+                </h3>
+
+                <p>
+                    If you have more free time, you can cover more matches. If you have less time, you can simply take fewer assignments.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    No Full-Time Commitment
+                </h3>
+
+                <p>
+                    This is a flexible opportunity for volleyball fans who want to earn extra income from their knowledge of the sport.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Frequently Asked Questions
+        </h2>
+
+        <div class="faq">
+
+            <div class="faq-item">
+
+                <h3>
+                    Do I need previous scouting experience?
+                </h3>
+
+                <p>
+                    No. Previous experience is not required. We will provide the necessary training and explain how to use the scouting system.
+                </p>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <h3>
+                    Do I need to own a car?
+                </h3>
+
+                <p>
+                    No, owning a car is not mandatory. However, having your own transport can be an advantage when travelling to match venues, especially outside major city centres.
+                </p>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <h3>
+                    How many matches do I need to cover?
+                </h3>
+
+                <p>
+                    There is no fixed monthly match requirement for everyone. During the application process, you can tell us how many matches you could realistically cover. Reliability and availability are important.
+                </p>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <h3>
+                    Where are the matches located?
+                </h3>
+
+                <p>
+                    Matches are located in different cities across China. Available assignments depend on local match schedules and coverage requirements.
+                </p>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <h3>
+                    What language do I need to speak?
+                </h3>
+
+                <p>
+                    Good English communication skills are required. A short English-language interview is part of the selection process.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPLY -->
+
+<section id="apply" class="cta">
+
+    <div class="container">
+
+        <h2>
+            Interested in Joining Us?
+        </h2>
+
+        <p>
+            Complete the application form to tell us a little about yourself, your location and your availability. It only takes a few minutes. We will review your application and get back to you.
+        </p>
+
+        <!-- REPLACE THIS URL WITH YOUR NEW GOOGLE FORM LINK -->
+
+        <a href="YOUR_NEW_GOOGLE_FORM_URL" class="btn btn-primary">
+            APPLY NOW
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        Volleyball Data Scout Recruitment • China
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>
